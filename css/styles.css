@@ -1132,7 +1132,10 @@ dd {
 
 @media (max-width: 520px) {
     .site-header {
-        padding-right: 14px;
+        width: calc(100% - 16px);
+        padding-right: 8px;
+        padding-left: 8px;
+        gap: 8px;
     }
 
     .brand__text {
@@ -1149,7 +1152,7 @@ dd {
     }
 
     .main-nav {
-        font-size: 12px;
+        display: none;
     }
 
     h1 {
@@ -1158,7 +1161,26 @@ dd {
     }
 
     .hero {
+        width: calc(100vw - 8px);
+        max-width: calc(100vw - 8px);
         min-height: 690px;
+    }
+
+    .hero__inner,
+    .hero__lead,
+    .hero__actions {
+        width: min(350px, calc(100vw - 28px));
+        max-width: min(350px, calc(100vw - 28px));
+        min-width: 0;
+    }
+
+    h1 {
+        width: min(350px, calc(100vw - 28px));
+        max-width: min(350px, calc(100vw - 28px));
+    }
+
+    .hero__lead {
+        font-size: 14px;
     }
 
     .hero__actions,
