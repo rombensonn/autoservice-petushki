@@ -219,6 +219,7 @@ h3 {
 }
 
 h1 {
+    width: min(100%, 820px);
     max-width: 820px;
     font-family: Georgia, "Times New Roman", serif;
     font-size: 76px;
@@ -247,6 +248,7 @@ h3 {
 }
 
 .hero__lead {
+    width: min(100%, 620px);
     max-width: 620px;
     margin: 20px 0 0;
     color: rgba(255, 255, 255, 0.78);
@@ -1151,7 +1153,8 @@ dd {
     }
 
     h1 {
-        font-size: 43px;
+        font-size: 36px;
+        line-height: 0.98;
     }
 
     .hero {
